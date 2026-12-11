@@ -1038,5 +1038,59 @@ models:
     - 23
     holdout_evaluable: 26
     holdout_correct: 25
+- id: gpt-6.3-astra
+  display_name: GPT-6.3 Astra
+  protocol: Direct OpenAI Responses API, Standard tier, MAX reasoning, 128000-token
+    inclusive output cap. Ten paired pilot tasks plus remaining 90 with up to 50 workers.
+    One accepted response per task; no retries. No tools or symbolic repair.
+  challenge64:
+    evaluable: 64
+    correct: 64
+    registry_id: gpt-6.3-astra
+  challenge100:
+    evaluable: 100
+    correct: 100
+  benchmarked36:
+    evaluable: 36
+    correct: 36
+    correct_formula_ast_sizes:
+    - 11
+    - 12
+    - 11
+    - 11
+    - 11
+    - 12
+    - 83
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 15
+    - 15
+    - 15
+    - 15
+    - 19
+    - 20
+    - 19
+    - 20
+    - 15
+    - 15
+    - 15
+    - 15
+    - 18
+    - 18
+    - 18
+    - 22
+    - 22
+    - 22
+    - 23
+    - 23
+    - 23
+    holdout_evaluable: 36
+    holdout_correct: 35
 holdout_version: challenge-holdouts-v2
 v1_registry: challenge100_round1_model_registry.yaml

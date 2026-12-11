@@ -14,6 +14,9 @@ Challenge100 is the maintained 100-task benchmark, combining the frozen
 Challenge64 set with 36 additional challenging problems. The leaderboards report
 Challenge100 results and the Challenge64 projection.
 
+[GPT-6.3 Astra](benchmarks/induction/docs/gpt63_astra_results.md) passed training on
+100/100 first attempts and holdout-v2 on 94/100 (59/64 Challenge64, 35/36 New36).
+
 [GPT-6.2 Astra and Sol](benchmarks/induction/docs/gpt62_astra_sol_results.md)
 passed holdout-v2 on 97/100 and 73/100 tasks, respectively.
 

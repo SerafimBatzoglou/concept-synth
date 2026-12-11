@@ -2,6 +2,8 @@
 
 **Holdouts v2:** five worlds per task; only the 14 changed tasks re-evaluated. [Version details](challenge_holdouts_v2.md) · [v1 results](leaderboard_holdout_v1.md).
 
+GPT-6.3 Astra passed training on 100/100 first attempts and holdout-v2 on 94/100 (59/64 Challenge64, 35/36 New36). [Protocol and accounting](gpt63_astra_results.md).
+
 Reflection Beam 501B used holdouts v2 from the start, MAX reasoning and a 131,072-token inclusive cap. Four non-evaluable-only residual calls were made. One HTTP529 task remains excluded; three historical outcomes retain unknown final usage. [Protocol and accounting](reflection_beam501b_results.md).
 
 Gemini 4 Neon passed holdout-v2 on 73/100. The final LOW pass made the remaining 23 answers evaluable without adding training or holdout passes. [Protocol and accounting](gemini_neon_results.md).
@@ -20,7 +22,7 @@ Kimi K3.1 Pro used holdouts v2 from the start, MAX reasoning and a 500,000-token
 
 Inception Mercury 3 used holdouts v2 from the start and includes authorized non-evaluable-only retries and residual passes. [Protocol and accounting](mercury3_results.md).
 
-Challenge100 is the ordered union of the frozen Challenge64 benchmark and the disjoint New36 component. All 40 Challenge100 models appear in the Challenge64 table, alongside 19 additional models with Challenge64 results. Each table is ranked independently by Holdout Correct % over all problems in its task set, so model order differs.
+Challenge100 is the ordered union of the frozen Challenge64 benchmark and the disjoint New36 component. All 41 Challenge100 models appear in the Challenge64 table, alongside 19 additional models with Challenge64 results. Each table is ranked independently by Holdout Correct % over all problems in its task set, so model order differs.
 
 Missing, provider-error, empty, output-limit-incomplete, and parse-invalid responses count as incorrect. A multi-formula response is evaluable if any submitted formula parses and correct if any submitted formula is train-valid. Residual cascades use parser-evaluable priority only, never correctness or holdout outcomes.
 
@@ -42,6 +44,7 @@ Output tokens include reasoning once and all known attempts, including non-evalu
 | Model | Holdout Correct %<br>(all problems) | Train Correct | Evaluable | Formula Complexity<br>(AST mean/median) | Output tokens (M) |
 |---|---:|---:|---:|---:|---:|
 | GPT-6.2 Astra | 97.0% (97/100) | 100/100 (100.0%) | 100/100 | 18.0 / 16.0 | 1.5 |
+| GPT-6.3 Astra | 94.0% (94/100) | 100/100 (100.0%) | 100/100 | 18.0 / 16.5 | 1.9 |
 | GPT-6 Astra | 85.0% (85/100) | 94/100 (94.0%) | 94/100 | 22.0 / 16.0 | 2.0 |
 | GPT-6.2 Sol | 73.0% (73/100) | 98/100 (98.0%) | 100/100 | 27.6 / 18.0 | 5.4 |
 | Gemini 4 Neon | 73.0% (73/100) | 77/100 (77.0%) | 100/100 | 17.3 / 17.0 | 27.3 |
@@ -93,6 +96,7 @@ Rows are ranked by Holdout Correct % (out of 64), then Train Correct, Evaluable 
 | Model | Holdout Correct %<br>(all problems) | Train Correct | Evaluable | Formula Complexity<br>(AST mean/median) |
 |---|---:|---:|---:|---:|
 | GPT-6.2 Astra | 96.9% (62/64) | 64/64 (100.0%) | 64/64 | 16.7 / 18.0 |
+| GPT-6.3 Astra | 92.2% (59/64) | 64/64 (100.0%) | 64/64 | 17.7 / 18.0 |
 | GPT-6 Astra | 87.5% (56/64) | 63/64 (98.4%) | 63/64 | 20.6 / 18.0 |
 | Gemini 4 Neon | 75.0% (48/64) | 51/64 (79.7%) | 64/64 | 17.1 / 18.0 |
 | Gemini Carbon | 73.4% (47/64) | 57/64 (89.1%) | 64/64 | 30.8 / 18.0 |

@@ -380,5 +380,12 @@ models:
     repair.
   source_type: verified_stored_score_copy
   source_release: gemini_neon_holdout_v2
+- id: gpt-6.3-astra
+  display_name: GPT-6.3 Astra
+  protocol: Direct OpenAI Responses API, Standard tier, MAX reasoning, 128000-token
+    inclusive output cap. Ten paired pilot tasks plus remaining 90 with up to 50 workers.
+    One accepted response per task; no retries. No tools or symbolic repair.
+  source_type: verified_stored_score_copy
+  source_release: gpt63_astra_holdout_v2
 holdout_version: challenge-holdouts-v2
 v1_registry: challenge64_round1_model_registry.yaml
