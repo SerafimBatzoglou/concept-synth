@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-11-18",
+  "as_of_date": "2026-12-11",
   "deduplication": "Reused probes, snapshots and copied response records are counted once; distinct actual retries are included.",
   "models": [
     {
@@ -242,6 +242,14 @@
       "physical_attempts": 262,
       "reasoning_included_once": true,
       "source_accounting_sha256": "413282634c180f82b703df22b70cc53b440ea07bc9c0555c512de49ebcb49d11",
+      "unreported_responses_lower_bound": 0
+    },
+    {
+      "model_id": "gpt-6.3-astra",
+      "output_tokens": 1876971,
+      "physical_attempts": 100,
+      "reasoning_included_once": true,
+      "source_accounting_sha256": "5145daaf703352cd46e2ff0cc5f6c6ef62e5aa5fe6dbe693efbcb6263584be69",
       "unreported_responses_lower_bound": 0
     }
   ],

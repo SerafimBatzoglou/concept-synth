@@ -379,6 +379,10 @@ def render(
                 "Four non-evaluable-only residual calls were made. One HTTP529 task remains excluded; "
                 "three historical outcomes retain unknown final usage. "
                 "[Protocol and accounting](reflection_beam501b_results.md).", ""]
+        if any(m['id'] == 'gpt-6.3-astra' for m in c100['models']):
+            lines[4:4] = [
+                "GPT-6.3 Astra passed training on 100/100 first attempts and holdout-v2 on 94/100 "
+                "(59/64 Challenge64, 35/36 New36). [Protocol and accounting](gpt63_astra_results.md).", ""]
     return "\n".join(lines)
 
 

@@ -325,6 +325,8 @@ and 73 holdout passes, respectively. Astra needed no retries; Sol needed five.
 The [Gemini 4 Neon release](docs/gemini_neon_results.md) adds 73 holdout passes
 from 100 strictly evaluable answers. The final LOW pass improved evaluability
 without changing the training or holdout scores.
+The [GPT-6.3 Astra release](docs/gpt63_astra_results.md) adds 100 strict first-attempt
+training passes and 94 holdout-v2 passes, including 59/64 on Challenge64.
 Historical v1 files remain unchanged. To reproduce both
 leaderboards from the frozen scores (no rescoring):
 
