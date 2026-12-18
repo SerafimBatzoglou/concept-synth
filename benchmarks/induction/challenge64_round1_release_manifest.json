@@ -27,8 +27,8 @@
     },
     {
       "path": "benchmarks/induction/docs/challenge64_round1_results.md",
-      "sha256": "540ef21228cc359120484d8cb2023e7ba4cae6d75ec9123343dc7bd26327665e",
-      "sizeBytes": 5774
+      "sha256": "e29e90e254a0c44f737fa2d939d2b293d200eaad20a28df0533f458fb8c88ecb",
+      "sizeBytes": 5846
     },
     {
       "path": "benchmarks/induction/docs/challenge64_round1_provenance.md",

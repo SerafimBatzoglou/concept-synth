@@ -383,6 +383,11 @@ def render(
             lines[4:4] = [
                 "GPT-6.3 Astra passed training on 100/100 first attempts and holdout-v2 on 94/100 "
                 "(59/64 Challenge64, 35/36 New36). [Protocol and accounting](gpt63_astra_results.md).", ""]
+        if any(m['id'] == 'gemini-helium' for m in c100['models']):
+            lines[4:4] = [
+                "Gemini Helium passed holdout-v2 on 67/100 tasks (39/64 Challenge64, 28/36 New36). "
+                "Eight HIGH retries raised strict coverage from 92 to 100 without adding any passes. "
+                "[Protocol and accounting](gemini_helium_results.md).", ""]
     return "\n".join(lines)
 
 

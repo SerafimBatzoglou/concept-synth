@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-11",
+  "as_of_date": "2026-12-18",
   "deduplication": "Reused probes, snapshots and copied response records are counted once; distinct actual retries are included.",
   "models": [
     {
@@ -250,6 +250,14 @@
       "physical_attempts": 100,
       "reasoning_included_once": true,
       "source_accounting_sha256": "5145daaf703352cd46e2ff0cc5f6c6ef62e5aa5fe6dbe693efbcb6263584be69",
+      "unreported_responses_lower_bound": 0
+    },
+    {
+      "model_id": "gemini-helium",
+      "output_tokens": 37974989,
+      "physical_attempts": 108,
+      "reasoning_included_once": true,
+      "source_accounting_sha256": "2ca370b274bf281070d0d985ee44c6271b8499917b968d312f6b5d8a3ceb3c47",
       "unreported_responses_lower_bound": 0
     }
   ],

@@ -2,6 +2,8 @@
 
 **Holdouts v2:** five worlds per task; only the 14 changed tasks re-evaluated. [Version details](challenge_holdouts_v2.md) · [v1 results](leaderboard_holdout_v1.md).
 
+Gemini Helium passed holdout-v2 on 67/100 tasks (39/64 Challenge64, 28/36 New36). Eight HIGH retries raised strict coverage from 92 to 100 without adding any passes. [Protocol and accounting](gemini_helium_results.md).
+
 GPT-6.3 Astra passed training on 100/100 first attempts and holdout-v2 on 94/100 (59/64 Challenge64, 35/36 New36). [Protocol and accounting](gpt63_astra_results.md).
 
 Reflection Beam 501B used holdouts v2 from the start, MAX reasoning and a 131,072-token inclusive cap. Four non-evaluable-only residual calls were made. One HTTP529 task remains excluded; three historical outcomes retain unknown final usage. [Protocol and accounting](reflection_beam501b_results.md).
@@ -22,7 +24,7 @@ Kimi K3.1 Pro used holdouts v2 from the start, MAX reasoning and a 500,000-token
 
 Inception Mercury 3 used holdouts v2 from the start and includes authorized non-evaluable-only retries and residual passes. [Protocol and accounting](mercury3_results.md).
 
-Challenge100 is the ordered union of the frozen Challenge64 benchmark and the disjoint New36 component. All 41 Challenge100 models appear in the Challenge64 table, alongside 19 additional models with Challenge64 results. Each table is ranked independently by Holdout Correct % over all problems in its task set, so model order differs.
+Challenge100 is the ordered union of the frozen Challenge64 benchmark and the disjoint New36 component. All 42 Challenge100 models appear in the Challenge64 table, alongside 19 additional models with Challenge64 results. Each table is ranked independently by Holdout Correct % over all problems in its task set, so model order differs.
 
 Missing, provider-error, empty, output-limit-incomplete, and parse-invalid responses count as incorrect. A multi-formula response is evaluable if any submitted formula parses and correct if any submitted formula is train-valid. Residual cascades use parser-evaluable priority only, never correctness or holdout outcomes.
 
@@ -50,6 +52,7 @@ Output tokens include reasoning once and all known attempts, including non-evalu
 | Gemini 4 Neon | 73.0% (73/100) | 77/100 (77.0%) | 100/100 | 17.3 / 17.0 | 27.3 |
 | Gemini Carbon | 70.0% (70/100) | 82/100 (82.0%) | 100/100 | 26.8 / 18.0 | 27.2 |
 | GPT-6.1 Sol | 67.0% (67/100) | 90/100 (90.0%) | 98/100 | 61.9 / 18.0 | 4.1 |
+| Gemini Helium | 67.0% (67/100) | 84/100 (84.0%) | 100/100 | 26.1 / 18.0 | 38.0 |
 | Claude Opus 5.5 | 55.0% (55/100) | 65/100 (65.0%) | 91/100 | 23.2 / 17.0 | 50.6 |
 | Gemini Hydrogen | 52.0% (52/100) | 73/100 (73.0%) | 95/100 | 40.8 / 18.0 | 51.0 |
 | Gemini 4 Argon | 40.0% (40/100) | 57/100 (57.0%) | 100/100 | 45.5 / 18.0 | 57.8 |
@@ -102,6 +105,7 @@ Rows are ranked by Holdout Correct % (out of 64), then Train Correct, Evaluable 
 | Gemini Carbon | 73.4% (47/64) | 57/64 (89.1%) | 64/64 | 30.8 / 18.0 |
 | GPT-6.1 Sol | 67.2% (43/64) | 61/64 (95.3%) | 63/64 | 45.7 / 18.0 |
 | GPT-6.2 Sol | 60.9% (39/64) | 62/64 (96.9%) | 64/64 | 33.1 / 18.0 |
+| Gemini Helium | 60.9% (39/64) | 54/64 (84.4%) | 64/64 | 30.8 / 18.0 |
 | Claude Opus 5.5 | 56.2% (36/64) | 46/64 (71.9%) | 59/64 | 26.0 / 18.0 |
 | Gemini Hydrogen | 50.0% (32/64) | 53/64 (82.8%) | 61/64 | 49.7 / 18.0 |
 | Claude Sonnet 5.5 | 42.2% (27/64) | 32/64 (50.0%) | 64/64 | 19.6 / 18.0 |
