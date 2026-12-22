@@ -42,8 +42,8 @@
     },
     {
       "path": "benchmarks/induction/docs/leaderboard.md",
-      "sha256": "1f05e7fbb4af3fae25b90fd36312805984084aa53231d060128285705aa79433",
-      "sizeBytes": 12780
+      "sha256": "4dc6e623f4ad7261f4803d608a66acfc9eb26a98834593d7b889436970bdaf46",
+      "sizeBytes": 13160
     },
     {
       "path": "benchmarks/induction/docs/challenge100_round1_provenance.md",
@@ -52,8 +52,8 @@
     },
     {
       "path": "benchmarks/induction/analysis/make_challenge100_leaderboard.py",
-      "sha256": "8bf1326f81447f7a13fd727ad2cee7599d4d8057bc1fc1df69fd2890034f0e20",
-      "sizeBytes": 22955
+      "sha256": "7162f9499738ee16b6d94a73994979c8bbfe6a7a785cb2aba6f7833ec7c609c2",
+      "sizeBytes": 23334
     },
     {
       "path": "benchmarks/induction/eval/deepseek_v4_1_flash_challenge100_round1_report.json",
@@ -132,8 +132,8 @@
     },
     {
       "path": "benchmarks/induction/docs/challenge100_leaderboard.svg",
-      "sha256": "7b6070659bd66535c9f13cd3909593bcf7172732b3892548658f0905b1f7648c",
-      "sizeBytes": 29833
+      "sha256": "f6f99c598bac3fffe7da58ca9278b819186aa9cf0a3567e028eec54a3d096083",
+      "sizeBytes": 30442
     },
     {
       "path": "benchmarks/induction/eval/challenge100_output_token_usage.json",

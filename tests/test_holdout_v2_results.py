@@ -42,7 +42,7 @@ def test_c64_copy_only_projection_and_schema():
     new=rows(BENCH/'eval/induction_challenge64_round1_holdout_eval_cache_v2.jsonl')
     patch={(r['model_id'],r['task_id']):r for r in rows(BENCH/'eval/challenge_holdouts_v2_affected_results.jsonl') if r['subset']=='challenge64'}
     validator=jsonschema.Draft202012Validator(read(BENCH/'schemas/eval_cache_record.schema.json'))
-    assert len(old)==3072 and len(new)==3904
+    assert len(old)==3072 and len(new)==3968
     # The first release's 48 models are unchanged; supplements are additive.
     assert {r['model_id'] for r in new[3072:3136]}=={'deepseek-v4.1-flash-1017'}
     assert {r['model_id'] for r in new[3136:3200]}=={'inception/mercury-3'}
@@ -56,7 +56,8 @@ def test_c64_copy_only_projection_and_schema():
     assert {r['model_id'] for r in new[3648:3712]}=={'gpt-6.2-sol'}
     assert {r['model_id'] for r in new[3712:3776]}=={'gemini-4-neon'}
     assert {r['model_id'] for r in new[3776:3840]}=={'gpt-6.3-astra'}
-    assert {r['model_id'] for r in new[3840:]}=={'gemini-helium'}
+    assert {r['model_id'] for r in new[3840:3904]}=={'gemini-helium'}
+    assert {r['model_id'] for r in new[3904:]}=={'claude-opus-5-6'}
     unchanged=0
     for before,after in zip(old,new):
         key=(before['model_id'],before['instance_id'])
@@ -78,7 +79,7 @@ def test_v2_totals_registry_and_preserved_training():
     old=yaml.safe_load((BENCH/'docs/challenge100_round1_model_registry.yaml').read_text())
     new=yaml.safe_load((BENCH/'docs/challenge100_round1_model_registry_holdout_v2.yaml').read_text())
     summary={m['model_id']:m for m in read(BENCH/'eval/challenge_holdouts_v2_model_summary.json')['models']}
-    assert len(summary)==48 and len(new['models'])==42
+    assert len(summary)==48 and len(new['models'])==43
     holds=rows(BENCH/'eval/induction_challenge64_round1_holdout_eval_cache_v2.jsonl')
     for before,after in zip(old['models'],new['models']):
         mid=before['id'];m=summary[mid]
