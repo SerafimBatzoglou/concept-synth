@@ -12,33 +12,33 @@
     },
     {
       "path": "benchmarks/induction/eval/induction_challenge64_round1_holdout_eval_cache_v2.jsonl",
-      "sha256": "69126ddf93e5aaefb8ed6fb84b6c4731af65c966287ebb473e42506afa75f1f2",
-      "sizeBytes": 4529052
+      "sha256": "aa16760540d0c274af9352fd713191fe9088a6b2f152afab50ef07f07d925016",
+      "sizeBytes": 4599204
     },
     {
       "path": "benchmarks/induction/docs/challenge100_round1_model_registry_holdout_v2.yaml",
-      "sha256": "cf153dd437ce5f2675321bb47908c0131c6afc25c503adef2b3524907d7100a5",
-      "sizeBytes": 25992
+      "sha256": "d53de260d297c14cb45e8beeb4aa245e93e1a943f4b2b1bad8152d1b1afb1c03",
+      "sizeBytes": 26886
     },
     {
       "path": "benchmarks/induction/docs/challenge64_round1_model_registry_holdout_v2.yaml",
-      "sha256": "597394018da3c346706395c8f3150607cc6a6325625489f6d1ceda0a3a24e988",
-      "sizeBytes": 18061
+      "sha256": "2529ea48b71d64d35ddee58b5446ebffac9c5027a115211bd1c2ef847478a508",
+      "sizeBytes": 18471
     },
     {
       "path": "benchmarks/induction/docs/leaderboard.md",
-      "sha256": "1f05e7fbb4af3fae25b90fd36312805984084aa53231d060128285705aa79433",
-      "sizeBytes": 12780
+      "sha256": "4dc6e623f4ad7261f4803d608a66acfc9eb26a98834593d7b889436970bdaf46",
+      "sizeBytes": 13160
     },
     {
       "path": "benchmarks/induction/docs/challenge100_leaderboard.svg",
-      "sha256": "7b6070659bd66535c9f13cd3909593bcf7172732b3892548658f0905b1f7648c",
-      "sizeBytes": 29833
+      "sha256": "f6f99c598bac3fffe7da58ca9278b819186aa9cf0a3567e028eec54a3d096083",
+      "sizeBytes": 30442
     },
     {
       "path": "benchmarks/induction/docs/challenge64_round1_results.md",
-      "sha256": "e29e90e254a0c44f737fa2d939d2b293d200eaad20a28df0533f458fb8c88ecb",
-      "sizeBytes": 5846
+      "sha256": "a92b76a4e57cb9376122e3dac85b25d4b8f61c8f258f554d527a0966a3b276be",
+      "sizeBytes": 5920
     },
     {
       "path": "benchmarks/induction/docs/leaderboard_holdout_v1.md",
@@ -72,8 +72,8 @@
     },
     {
       "path": "benchmarks/induction/analysis/make_challenge100_leaderboard.py",
-      "sha256": "8bf1326f81447f7a13fd727ad2cee7599d4d8057bc1fc1df69fd2890034f0e20",
-      "sizeBytes": 22955
+      "sha256": "7162f9499738ee16b6d94a73994979c8bbfe6a7a785cb2aba6f7833ec7c609c2",
+      "sizeBytes": 23334
     },
     {
       "path": "benchmarks/induction/analysis/make_challenge64_round1_table.py",
@@ -87,8 +87,8 @@
     },
     {
       "path": "tests/test_holdout_v2_results.py",
-      "sha256": "521c152fdd3afe0dfe39076f684c5550c5714b5e413d3400c4112470002464e3",
-      "sizeBytes": 6997
+      "sha256": "3099ae21274cc3ccceaacd5af3a0a13d4bc93c7cb659a2d4f5f90b7a7a66022a",
+      "sizeBytes": 7069
     },
     {
       "path": "benchmarks/induction/data/challenge_holdouts_v2/manifest.json",
@@ -97,13 +97,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "abe2bc87c5d7aa45cdc6d33126fe020f4f8590bf8d7b71abc8a9d338df600cbd",
-      "sizeBytes": 6115
+      "sha256": "35dbac4727f4fce3751d135e3eb9b24fb0d8dc226ea0a31eeca71b85a98f3948",
+      "sizeBytes": 6270
     },
     {
       "path": "benchmarks/induction/README.md",
-      "sha256": "ebd92e229b6b33d6f2e767146c4175895b7752259fb3537b6cf8359f933914a2",
-      "sizeBytes": 13221
+      "sha256": "81d1208042ac3dec8bf0e746f7c669f38d71c1d9bfcf7bce399332aee1de86eb",
+      "sizeBytes": 13370
     },
     {
       "path": "benchmarks/induction/eval/deepseek_flash1017_challenge100_holdout_v2.json",
@@ -112,13 +112,13 @@
     },
     {
       "path": "benchmarks/induction/eval/induction_challenge64_round1_eval_cache_v2.jsonl",
-      "sha256": "65123f3249bda4cd65bd0f1f757a526f6c3c07d7f082e58da62ac3a02f575d23",
-      "sizeBytes": 5655534
+      "sha256": "a3fd60aba0dfb0cabfed31170bb4605435d78bcc55d644bd5d8384c49caaf2b3",
+      "sizeBytes": 5754347
     },
     {
       "path": "benchmarks/induction/eval/challenge100_output_token_usage_v2.json",
-      "sha256": "e8d0c4a2608086697912195aef431ffbe33c0303370e06de3269a0739f477396",
-      "sizeBytes": 8968
+      "sha256": "b4fc626f57c8c53cda9014abe8064dbe8650f527f8884461ead39ae5ff07f550",
+      "sizeBytes": 9267
     },
     {
       "path": "benchmarks/induction/predictions/deepseek_flash1017_challenge100_predictions_v2.jsonl.gz",
@@ -132,13 +132,13 @@
     },
     {
       "path": "tests/test_flash1017_results.py",
-      "sha256": "06276ffb69e411f8b893d51c5d90d83a8187665179cbabeee10c362c33b30e34",
+      "sha256": "8a32da58b6a63d6b1e3bf618af3d3dc115e2a9d4e46089ec616d869ed71bceb1",
       "sizeBytes": 5278
     },
     {
       "path": "tests/test_challenge100_token_table.py",
-      "sha256": "54663045cbeec1efef55cdb5a0f5dd4f96cf667f0cce46c14d0fdebe45e00e89",
-      "sizeBytes": 6079
+      "sha256": "51ef7ce61c4f11266b728db0881abe6c31f2f88b5dfc9fed3a595345c3422b0d",
+      "sizeBytes": 6107
     },
     {
       "path": "benchmarks/induction/eval/mercury3_challenge100_holdout_v2.json",
@@ -157,7 +157,7 @@
     },
     {
       "path": "tests/test_mercury3_results.py",
-      "sha256": "4eb8c1adfa855447d151a80bd4bb7c51a0bb0a69cda872d10c5bb4018225dac9",
+      "sha256": "0d16b100502b7e86710d09f22b54b0cbdc76598f4a0244a82696ee339149dea9",
       "sizeBytes": 9276
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "path": "tests/test_kimi_k31_pro_results.py",
-      "sha256": "8ab610a09a905476060719e72a3cac053ec94e54d2f9eaabf04044aed1143ac7",
+      "sha256": "ca59ef4dcfa76e8cd9e313d5a88c719bfc6f6a22d902039901abff756f97a1f1",
       "sizeBytes": 8624
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "path": "tests/test_haiku55_results.py",
-      "sha256": "ae9cf2406862e57ede622347eb7683cca758b74f42f3ba9896d6ccb54e206946",
+      "sha256": "99a4fc89e443eb578f173fce6513e88597fc7f17f2202830430edecb1f5dfb43",
       "sizeBytes": 8170
     },
     {
@@ -217,8 +217,8 @@
     },
     {
       "path": "tests/test_terra61_results.py",
-      "sha256": "fd58e063c223eec3867cacc5fab83dbcccebb1d346c05267a6c1c4b084419898",
-      "sizeBytes": 8402
+      "sha256": "7a4cdd59a240539cb238a6621143b1989fbc0e7dede63d9f0f7141dce59ec7cf",
+      "sizeBytes": 8403
     },
     {
       "path": "benchmarks/induction/eval/reflection_beam501b_challenge100_holdout_v2.json",
@@ -237,7 +237,7 @@
     },
     {
       "path": "tests/test_reflection_beam501b_results.py",
-      "sha256": "3483eb2c61c0e2ca754e92fe44262a3c065ebd6abf6dc206d130d0bd0b5e4fa1",
+      "sha256": "ad84158abda624e547b3b55a14f566cc87a9afdca3cd170d2e20a238d148bf6d",
       "sizeBytes": 6958
     },
     {
@@ -369,6 +369,26 @@
       "path": "tests/test_gemini_helium_results.py",
       "sha256": "43eae7b0dca6d4774ed979a29e61a48de169055b1383cbf8866e0fd5929eb96e",
       "sizeBytes": 3854
+    },
+    {
+      "path": "benchmarks/induction/eval/opus56_challenge100_holdout_v2.json",
+      "sha256": "e1a43884bfaffcbfd599ec79adb45c8c8d385ba8ed0ccf9a6c8e3eb3b93422f4",
+      "sizeBytes": 245894
+    },
+    {
+      "path": "benchmarks/induction/docs/opus56_results.md",
+      "sha256": "7c09bbb6f21dd2e19d98601f35f3e93f520144a9038be6273e7f68b71265a936",
+      "sizeBytes": 1737
+    },
+    {
+      "path": "benchmarks/induction/predictions/opus56_challenge100_predictions_v2.jsonl.gz",
+      "sha256": "dc3614ce1f49c4b3fac7e7caa7569c32d65c0f054ab053a84b00587ef43e70a6",
+      "sizeBytes": 2619
+    },
+    {
+      "path": "tests/test_opus56_results.py",
+      "sha256": "9b9a911005dd308dc95514a6f01b8842408b01df3172b1397f5918bd456c5743",
+      "sizeBytes": 4266
     }
   ],
   "counts": {
@@ -380,10 +400,10 @@
     "unchangedTasksNotRescored": 86
   },
   "currentConfigurations": {
-    "challenge100": 42,
-    "challenge64": 61
+    "challenge100": 43,
+    "challenge64": 62
   },
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "flash1017Supplement": {
     "affectedRows": 14,
     "eligibleHoldoutEvaluations": 3,
@@ -558,6 +578,22 @@
     "trainCorrect": 9
   },
   "modelApiCalls": 0,
+  "opus56Supplement": {
+    "acceptedGenerations": 131,
+    "acceptedRetries": 31,
+    "batchRequests": 26,
+    "evaluable": 100,
+    "finalUsageUnknownRequests": 0,
+    "holdoutCorrect": 91,
+    "holdoutV2UsedFromStart": true,
+    "precedingChallenge64RowsPreservedPerCache": 3904,
+    "publicationModelCalls": 0,
+    "publicationScorerCalls": 0,
+    "report": "benchmarks/induction/eval/opus56_challenge100_holdout_v2.json",
+    "standardRequests": 105,
+    "strictEvaluable": 100,
+    "trainCorrect": 94
+  },
   "preservedV1SourceHashes": {
     "benchmarks/induction/data/challenge100_legacy_holdouts_v1.jsonl": "fa967a8ec5e9d2d9203869ab0f0d4b86e3a88a3b26ad229c8fbc8a058640b636",
     "benchmarks/induction/data/induction_ci_v1.yaml.gz": "506c8977541e73dcd2f17675412cb0c2d82106d0060abcae1052b08ea3394fa0",
@@ -608,7 +644,7 @@
     "trainCorrect": 11
   },
   "schemaVersion": "induction_holdout_evaluation_release_manifest_v2",
-  "scope": "Verified published configurations: 61 Challenge64, 42 Challenge100. Gemini Helium adds 100 XHIGH originals and eight HIGH retries on Flex.",
+  "scope": "Verified published configurations: 62 Challenge64, 43 Challenge100. Claude Opus 5.6 adds 100 MAX originals, 28 XHIGH and 3 HIGH retries.",
   "terra61Supplement": {
     "evaluable": 100,
     "finalUsageUnknownRequests": 1,

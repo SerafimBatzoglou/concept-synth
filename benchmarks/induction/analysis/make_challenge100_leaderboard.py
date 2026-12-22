@@ -388,6 +388,11 @@ def render(
                 "Gemini Helium passed holdout-v2 on 67/100 tasks (39/64 Challenge64, 28/36 New36). "
                 "Eight HIGH retries raised strict coverage from 92 to 100 without adding any passes. "
                 "[Protocol and accounting](gemini_helium_results.md).", ""]
+        if any(m['id'] == 'claude-opus-5-6' for m in c100['models']):
+            lines[4:4] = [
+                "Claude Opus 5.6 passed holdout-v2 on 71/100 first attempts and 91/100 after retries "
+                "(58/64 Challenge64, 33/36 New36). Only token-capped, non-evaluable responses were retried. "
+                "[Protocol and accounting](opus56_results.md).", ""]
     return "\n".join(lines)
 
 

@@ -14,6 +14,9 @@ Challenge100 is the maintained 100-task benchmark, combining the frozen
 Challenge64 set with 36 additional challenging problems. The leaderboards report
 Challenge100 results and the Challenge64 projection.
 
+[Claude Opus 5.6](benchmarks/induction/docs/opus56_results.md) passed training on
+94/100 tasks and holdout-v2 on 91/100 (58/64 Challenge64, 33/36 New36).
+
 [Gemini Helium](benchmarks/induction/docs/gemini_helium_results.md) passed training on
 84/100 tasks and holdout-v2 on 67/100 (39/64 Challenge64, 28/36 New36).
 

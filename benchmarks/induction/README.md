@@ -330,6 +330,8 @@ training passes and 94 holdout-v2 passes, including 59/64 on Challenge64.
 The [Gemini Helium release](docs/gemini_helium_results.md) adds 67 holdout-v2
 passes. Eight HIGH retries raised strict coverage from 92 to 100 tasks without
 changing the training or holdout scores.
+The [Claude Opus 5.6 release](docs/opus56_results.md) reports 71 holdout-v2
+passes on first attempts and 91 after retries on token-capped responses.
 Historical v1 files remain unchanged. To reproduce both
 leaderboards from the frozen scores (no rescoring):
 

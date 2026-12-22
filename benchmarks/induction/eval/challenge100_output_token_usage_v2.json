@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-18",
+  "as_of_date": "2026-12-22",
   "deduplication": "Reused probes, snapshots and copied response records are counted once; distinct actual retries are included.",
   "models": [
     {
@@ -258,6 +258,14 @@
       "physical_attempts": 108,
       "reasoning_included_once": true,
       "source_accounting_sha256": "2ca370b274bf281070d0d985ee44c6271b8499917b968d312f6b5d8a3ceb3c47",
+      "unreported_responses_lower_bound": 0
+    },
+    {
+      "model_id": "claude-opus-5-6",
+      "output_tokens": 9037785,
+      "physical_attempts": 131,
+      "reasoning_included_once": true,
+      "source_accounting_sha256": "5d5c9046d6685766b243346cc3f1780788e0b22436facf27b87dbb2f07674168",
       "unreported_responses_lower_bound": 0
     }
   ],

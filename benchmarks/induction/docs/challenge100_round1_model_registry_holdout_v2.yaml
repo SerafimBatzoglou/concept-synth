@@ -1141,5 +1141,57 @@ models:
     - 23
     holdout_evaluable: 30
     holdout_correct: 28
+- id: claude-opus-5-6
+  display_name: Claude Opus 5.6
+  protocol: Anthropic API with adaptive thinking. 100 MAX originals, 28 XHIGH retries
+    (2 standard, 26 batch), then 3 HIGH retries. Only token-capped, non-evaluable
+    responses retried. 128,000 output tokens per attempt including thinking. No tools
+    or symbolic repair.
+  challenge64:
+    evaluable: 64
+    correct: 61
+    registry_id: claude-opus-5-6
+  challenge100:
+    evaluable: 100
+    correct: 94
+  benchmarked36:
+    evaluable: 36
+    correct: 33
+    correct_formula_ast_sizes:
+    - 11
+    - 12
+    - 11
+    - 11
+    - 11
+    - 12
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 15
+    - 15
+    - 15
+    - 15
+    - 19
+    - 20
+    - 19
+    - 20
+    - 15
+    - 15
+    - 15
+    - 15
+    - 22
+    - 22
+    - 22
+    - 23
+    - 23
+    - 23
+    holdout_evaluable: 33
+    holdout_correct: 33
 holdout_version: challenge-holdouts-v2
 v1_registry: challenge100_round1_model_registry.yaml
